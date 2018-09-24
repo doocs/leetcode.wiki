@@ -11,16 +11,22 @@
     ├───021.Merge Two Sorted Lists
     ├───023.Merge k Sorted Lists
     ├───024.Swap Nodes in Pairs
+    ├───046.Permutations
+    ├───047.Permutations II
+    ├───053.Maximum Subarray
     ├───062.Unique Paths
     ├───063.Unique Paths II
     ├───070.Climbing Stairs
     ├───082.Remove Duplicates from Sorted List II
     ├───083.Remove Duplicates from Sorted List
+    ├───153.Find Minimum in Rotated Sorted Array
+    ├───189.Rotate Array
     ├───198.House Robber
     ├───203.Remove Linked List Elements
+    ├───231.Power of Two
     ├───237.Delete Node in a Linked List
+    ├───344.Reverse String
     └───876.Middle of the Linked List
-
 ```
 
 ## Contributors
