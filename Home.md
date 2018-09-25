@@ -2,11 +2,14 @@
 
 ## Solution Tree
 ```
+├───.github
+│   └───ISSUE_TEMPLATE
 └───solution
     ├───001.Two Sum
     ├───002.Add Two Numbers
     ├───007.Reverse Integer
     ├───013.Roman to Integer
+    ├───014.Longest Common Prefix
     ├───019.Remove Nth Node From End of List
     ├───021.Merge Two Sorted Lists
     ├───023.Merge k Sorted Lists
