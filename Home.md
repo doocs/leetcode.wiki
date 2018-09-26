@@ -10,6 +10,7 @@
     ├───007.Reverse Integer
     ├───013.Roman to Integer
     ├───014.Longest Common Prefix
+    ├───015.3Sum
     ├───019.Remove Nth Node From End of List
     ├───021.Merge Two Sorted Lists
     ├───023.Merge k Sorted Lists
@@ -20,6 +21,7 @@
     ├───062.Unique Paths
     ├───063.Unique Paths II
     ├───070.Climbing Stairs
+    ├───075.Sort Colors
     ├───082.Remove Duplicates from Sorted List II
     ├───083.Remove Duplicates from Sorted List
     ├───153.Find Minimum in Rotated Sorted Array
