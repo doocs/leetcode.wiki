@@ -1,6 +1,6 @@
 ![LeetCode-GitHub](http://p9ucdlghd.bkt.clouddn.com/leetcode-github.png)
 
-## Solution Tree
+## Doc Tree
 ```
 ├───.github
 │   └───ISSUE_TEMPLATE
@@ -15,6 +15,7 @@
     ├───021.Merge Two Sorted Lists
     ├───023.Merge k Sorted Lists
     ├───024.Swap Nodes in Pairs
+    ├───031.Next Permutation
     ├───046.Permutations
     ├───047.Permutations II
     ├───053.Maximum Subarray
