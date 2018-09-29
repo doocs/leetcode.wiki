@@ -2,39 +2,40 @@
 
 ## Doc Tree
 ```
-├───.github
-│   └───ISSUE_TEMPLATE
-└───solution
-    ├───001.Two Sum
-    ├───002.Add Two Numbers
-    ├───007.Reverse Integer
-    ├───013.Roman to Integer
-    ├───014.Longest Common Prefix
-    ├───015.3Sum
-    ├───019.Remove Nth Node From End of List
-    ├───021.Merge Two Sorted Lists
-    ├───023.Merge k Sorted Lists
-    ├───024.Swap Nodes in Pairs
-    ├───031.Next Permutation
-    ├───046.Permutations
-    ├───047.Permutations II
-    ├───053.Maximum Subarray
-    ├───062.Unique Paths
-    ├───063.Unique Paths II
-    ├───070.Climbing Stairs
-    ├───075.Sort Colors
-    ├───082.Remove Duplicates from Sorted List II
-    ├───083.Remove Duplicates from Sorted List
-    ├───094.Binary Tree Inorder Traversal
-    ├───136.Single Number
-    ├───153.Find Minimum in Rotated Sorted Array
-    ├───189.Rotate Array
-    ├───198.House Robber
-    ├───203.Remove Linked List Elements
-    ├───231.Power of Two
-    ├───237.Delete Node in a Linked List
-    ├───344.Reverse String
-    └───876.Middle of the Linked List
+├─.github
+│  └─ISSUE_TEMPLATE
+└─solution
+    ├─001.Two Sum
+    ├─002.Add Two Numbers
+    ├─007.Reverse Integer
+    ├─013.Roman to Integer
+    ├─014.Longest Common Prefix
+    ├─015.3Sum
+    ├─019.Remove Nth Node From End of List
+    ├─020.Valid Parentheses
+    ├─021.Merge Two Sorted Lists
+    ├─023.Merge k Sorted Lists
+    ├─024.Swap Nodes in Pairs
+    ├─031.Next Permutation
+    ├─046.Permutations
+    ├─047.Permutations II
+    ├─053.Maximum Subarray
+    ├─062.Unique Paths
+    ├─063.Unique Paths II
+    ├─070.Climbing Stairs
+    ├─075.Sort Colors
+    ├─082.Remove Duplicates from Sorted List II
+    ├─083.Remove Duplicates from Sorted List
+    ├─094.Binary Tree Inorder Traversal
+    ├─136.Single Number
+    ├─153.Find Minimum in Rotated Sorted Array
+    ├─189.Rotate Array
+    ├─198.House Robber
+    ├─203.Remove Linked List Elements
+    ├─231.Power of Two
+    ├─237.Delete Node in a Linked List
+    ├─344.Reverse String
+    └─876.Middle of the Linked List
 ```
 
 ## Contributors
