@@ -26,6 +26,8 @@
     ├───075.Sort Colors
     ├───082.Remove Duplicates from Sorted List II
     ├───083.Remove Duplicates from Sorted List
+    ├───086.Partition List
+    ├───092.Reverse Linked List II
     ├───094.Binary Tree Inorder Traversal
     ├───136.Single Number
     ├───144.Binary Tree Preorder Traversal
@@ -35,6 +37,7 @@
     ├───198.House Robber
     ├───203.Remove Linked List Elements
     ├───231.Power of Two
+    ├───235.Lowest Common Ancestor of a Binary Search Tree
     ├───237.Delete Node in a Linked List
     ├───344.Reverse String
     └───876.Middle of the Linked List
