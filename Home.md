@@ -17,6 +17,7 @@
     ├───023.Merge k Sorted Lists
     ├───024.Swap Nodes in Pairs
     ├───031.Next Permutation
+    ├───032.Longest Valid Parentheses
     ├───046.Permutations
     ├───047.Permutations II
     ├───053.Maximum Subarray
@@ -32,6 +33,7 @@
     ├───136.Single Number
     ├───144.Binary Tree Preorder Traversal
     ├───145.Binary Tree Postorder Traversal
+    ├───150.Evaluate Reverse Polish Notation
     ├───153.Find Minimum in Rotated Sorted Array
     ├───189.Rotate Array
     ├───198.House Robber
