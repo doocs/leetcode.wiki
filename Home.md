@@ -27,6 +27,7 @@
     ├───075.Sort Colors
     ├───082.Remove Duplicates from Sorted List II
     ├───083.Remove Duplicates from Sorted List
+    ├───084.Largest Rectangle in Histogram
     ├───086.Partition List
     ├───092.Reverse Linked List II
     ├───094.Binary Tree Inorder Traversal
@@ -41,7 +42,9 @@
     ├───231.Power of Two
     ├───235.Lowest Common Ancestor of a Binary Search Tree
     ├───237.Delete Node in a Linked List
+    ├───295.Find Median from Data Stream
     ├───344.Reverse String
+    ├───703.Kth Largest Element in a Stream
     └───876.Middle of the Linked List
 ```
 
