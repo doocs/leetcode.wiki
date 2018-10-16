@@ -23,7 +23,7 @@
     ├───028.Implement strStr()
     ├───031.Next Permutation
     ├───032.Longest Valid Parentheses
-    ├───035.Search Insertion Location
+    ├───035.Search Insert Position
     ├───046.Permutations
     ├───047.Permutations II
     ├───053.Maximum Subarray
@@ -60,6 +60,7 @@
     ├───295.Find Median from Data Stream
     ├───328.Odd Even Linked List
     ├───344.Reverse String
+    ├───695.Max Area of Island
     ├───703.Kth Largest Element in a Stream
     ├───707.Design Linked List
     └───876.Middle of the Linked List
@@ -68,7 +69,7 @@
 ## Contributors
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-| <center> [<img src="https://avatars3.githubusercontent.com/u/21008209?v=4" width="100px;"/>](https://github.com/yanglbme)</center> | <center> [<img src="https://avatars3.githubusercontent.com/u/23625436?v=4" width="100px;"/>](https://github.com/chakyam) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/10081554?v=4" width="100px;"/>](https://github.com/zhkmxx9302013) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/40383345?v=4" width="100px;"/>](https://github.com/MarkKuang1991) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/12371194?v=4" width="100px;"/>](https://github.com/fonxian) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/25222367?v=4" width="100px;"/>](https://github.com/zhanary) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/42396616?v=4" width="100px;"/>](https://github.com/ZhouTingZhaobiu) </center> |
-|---|---|---|---|---|---|---|
+| <center> [<img src="https://avatars3.githubusercontent.com/u/21008209?v=4" width="100px;"/>](https://github.com/yanglbme)</center> | <center> [<img src="https://avatars3.githubusercontent.com/u/23625436?v=4" width="100px;"/>](https://github.com/chakyam) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/10081554?v=4" width="100px;"/>](https://github.com/zhkmxx9302013) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/40383345?v=4" width="100px;"/>](https://github.com/MarkKuang1991) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/12371194?v=4" width="100px;"/>](https://github.com/fonxian) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/25222367?v=4" width="100px;"/>](https://github.com/zhanary) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/42396616?v=4" width="100px;"/>](https://github.com/ZhouTingZhaobiu) </center> | <center> [<img src="https://avatars3.githubusercontent.com/u/31923541?v=4" width="100px;"/>](https://github.com/zouwx2cs) </center> |
+|---|---|---|---|---|---|---|---|
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
