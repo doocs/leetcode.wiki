@@ -330,6 +330,9 @@
 │   ├── 0094.Binary Tree Inorder Traversal
 │   │   ├── README.md
 │   │   └── Solution.java
+│   ├── 0096.Unique Binary Search Trees
+│   │   ├── README.md
+│   │   └── Solution.java
 │   ├── 0102.Binary Tree Level Order Traversal
 │   │   ├── README.md
 │   │   └── Solution.java
@@ -598,8 +601,6 @@
 │       ├── Solution.java
 │       └── Solution.py
 └── SOLUTION_TREE.md
-
-
 ```
 
 ## Contributors
